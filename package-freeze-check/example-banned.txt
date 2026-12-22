@@ -1,0 +1,12 @@
+# Example banned-phrase list for freeze_check.py
+# One phrase per line. Lines that are empty or start with # are ignored.
+# Matching is case-insensitive. Copy and edit this file for a new package.
+lorem ipsum
+insert company
+insert client
+replace this
+sample text
+coming soon
+FIXME
+[YOUR NAME HERE]
+CONFIDENTIAL — INTERNAL ONLY

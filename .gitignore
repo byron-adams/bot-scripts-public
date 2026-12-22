@@ -1,0 +1,38 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.wrangler/
+
+# Data, logs, backups, documents
+*.log
+logs/
+test-logs/
+backups/
+backup-*/
+*.bak
+*.bak-*
+*.pdf
+*.xlsx
+*.xls
+*.zip
+state.json
+*_state.json
+
+# Private term list and generated data
+terms.yaml
+config.json
+*.csv
+*.json
+!localai/mcp.json
